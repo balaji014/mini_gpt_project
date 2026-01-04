@@ -1,0 +1,18 @@
+# Core LLM libraries
+transformers>=4.40.0
+torch>=2.0.0
+accelerate>=0.27.0
+
+# Config & utilities
+pyyaml>=6.0
+tqdm>=4.66.0
+
+# CLI / logging
+rich>=13.7.0
+
+# Optional (for notebooks & experimentation)
+jupyter
+notebook
+
+# Optional (testing)
+pytest>=8.0.0
